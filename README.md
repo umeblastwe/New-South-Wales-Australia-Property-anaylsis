@@ -1,4 +1,4 @@
-# New South Wales (NSW) Property Analysis
+# NSW (Australia) Property Analysis
 
 This project provides a detailed analysis of property data in **New South Wales, Australia**.  
 The report highlights key insights on property types, area distribution, council-level performance, and trends over the years.
