@@ -1,74 +1,54 @@
-# NSW Property Market Analysis – NSW, Australia
+# New South Wales (NSW) Property Analysis
 
-This project analyzes property purchase data in New South Wales (NSW), Australia.  
-It highlights trends, council performance, property types, and area-price relationships using interactive data visualizations.
-
----
-
-## **Page 1 – Overview**
-- **Average purchase price trend by year**  
-- **Property percentage by primary purpose** (residential vs non-residential)  
-- **Property counts by council members**  
-
-![Overview](./images/Overview.png)
-
-**Analysis:**  
-*Insert your key findings here, e.g.,*  
-> The average purchase price has shown steady growth year-on-year, with residential properties making up over 70% of transactions. The councils with the highest counts were concentrated around Sydney metropolitan regions.
+This project provides a detailed analysis of property data in **New South Wales, Australia**.  
+The report highlights key insights on property types, area distribution, council-level performance, and trends over the years.
 
 ---
 
-## **Page 2 – Council Insights**
-- **Top 10 councils by total purchase value**  
-- **Average purchase price by council**  
-- **Price trends over time across councils**  
+## **1. Overview**
+This section provides a high-level summary of property data, including:
+- Average prices over time
+- Property counts and distribution by purpose
+- General market trends in NSW
 
-![Council Insights](./images/Council%20Dashboard.png)
-
-**Analysis:**  
-*Insert your key findings here, e.g.,*  
-> Sydney, Parramatta, and Blacktown councils lead in both purchase count and value. Regional councils show a more moderate growth in pricing over the last decade.
+![Overview](https://raw.githubusercontent.com/umeblastwe/New-South-Wales-Australia-Property-anaylsis/main/New%20South%20Wales%20Australia%20Property%20anaylsis.Report/images/Overview.png)
 
 ---
 
-## **Page 3 – Property Types**
-- **Matrix view of houses vs units across councils**  
-- **Bar graph: property count by type**  
-- **Average area and price trends by type**  
+## **2. Area Analysis**
+Insights on property area distribution across NSW, highlighting:
+- Average area size
+- Distribution of properties based on lot size
+- Key outliers and patterns in property dimensions
 
-![Property Types](./images/Property%20Type%20%26%20Purpose.png)
-
-**Analysis:**  
-*Insert your key findings here, e.g.,*  
-> Detached houses dominate in suburban councils, while units are heavily concentrated in high-density urban councils. Average unit prices have risen faster compared to houses.
+![Area Analysis](https://raw.githubusercontent.com/umeblastwe/New-South-Wales-Australia-Property-anaylsis/main/New%20South%20Wales%20Australia%20Property%20anaylsis.Report/images/Area%20Analysis.png)
 
 ---
 
-## **Page 4 – Area & Price**
-- **Area type filter for flexible exploration**  
-- **Scatter plot: average area vs purchase price**  
-- **Property percentage by council**  
-- **Average area by council name**  
+## **3. Council Dashboard**
+This dashboard provides council-level insights:
+- Top councils by total property value
+- Average price per council
+- Number of properties managed by each council
 
-![Area Analysis](./images/Area%20Analysis.png)
-
-**Analysis:**  
-*Insert your key findings here, e.g.,*  
-> Larger property areas are more common in regional councils but do not always correlate with higher prices, suggesting location has a stronger impact on value.
+![Council Dashboard](https://raw.githubusercontent.com/umeblastwe/New-South-Wales-Australia-Property-anaylsis/main/New%20South%20Wales%20Australia%20Property%20anaylsis.Report/images/Council%20Dashboard.png)
 
 ---
 
-## **Key Insights**
-- Urban councils dominate both in price and transaction volume.  
-- Residential properties are the majority but show varying growth trends depending on the region.  
-- Property area does not directly determine value; proximity to metropolitan zones plays a more significant role.  
+## **4. Property Type & Purpose**
+Analysis of property types and their intended purpose:
+- Distribution by residential, commercial, and other categories
+- Insights into the primary purposes driving property purchases
+- Comparative breakdown of property types in different regions
+
+![Property Type & Purpose](https://raw.githubusercontent.com/umeblastwe/New-South-Wales-Australia-Property-anaylsis/main/New%20South%20Wales%20Australia%20Property%20anaylsis.Report/images/Property%20Type%20%26%20Purpose.png)
 
 ---
 
-## **How to Explore**
-- Clone this repository.
-- Open the Power BI file for interactive exploration.
-- Check the `images` folder for static visual insights.
+## **Tools Used**
+- **Power BI** for data visualization  
+- **Excel** for initial data cleaning and transformation  
+-
 
 ## Created By Umaid Bawany
 
